@@ -9,7 +9,13 @@
 
 Address: `0x0B01c339DFAEad1F70b70A554344993D27Cbc498`
 
+Abi: https://github.com/taisukemino/AmeToken/blob/master/AmeToken.json
+
 Etherscan: https://ropsten.etherscan.io/address/0x0b01c339dfaead1f70b70a554344993d27cbc498
+
+GitHub: https://github.com/taisukemino/AmeToken
+
+
 
 ## cDai
 
