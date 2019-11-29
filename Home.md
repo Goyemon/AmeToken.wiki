@@ -1,11 +1,9 @@
 # ropsten
-## sai
+## Sai
 
 ## cSai
 
-## dai
-
-- the ame contract
+## Dai(Ame)
 
 Address: `0x0B01c339DFAEad1F70b70A554344993D27Cbc498`
 
@@ -15,22 +13,14 @@ Code: https://github.com/taisukemino/AmeToken/blob/master/AmeToken.sol
 
 Etherscan: https://ropsten.etherscan.io/address/0x0b01c339dfaead1f70b70a554344993d27cbc498
 
-
-
-
 ## cDai
 
-
-
-
-
-
 # mainnet
-## sai
+## Sai
 
 ## cSai
 
-## dai
+## Dai
 
 Address: `0x6B175474E89094C44Da98b954EedeAC495271d0F`
 
