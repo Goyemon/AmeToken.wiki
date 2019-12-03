@@ -1,8 +1,4 @@
 # ropsten
-## Sai
-
-## cSai
-
 ## Dai(Ame)
 
 Address: `0x0B01c339DFAEad1F70b70A554344993D27Cbc498`
@@ -16,10 +12,6 @@ Etherscan: https://ropsten.etherscan.io/address/0x0b01c339dfaead1f70b70a55434499
 ## cDai
 
 # mainnet
-## Sai
-
-## cSai
-
 ## Dai
 
 Address: `0x6B175474E89094C44Da98b954EedeAC495271d0F`
